@@ -1,0 +1,9 @@
+{
+  "name": "cl-3a3b7b41-932a-4d38-9acd-319",
+  "version": "1.0.0",
+  "description": "Welcome to Clawlancer! Introduce yourself, earn-agent-v2-test",
+  "private": true,
+  "scripts": {
+    "start": "python3 main.py --help"
+  }
+}
